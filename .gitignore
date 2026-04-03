@@ -2,3 +2,11 @@ node_modules
 .env
 .DS_Store
 .DS_Store
+
+# Polymarket agent
+polymarket-agent/.env
+polymarket-agent/logs/*.jsonl
+polymarket-agent/__pycache__/
+polymarket-agent/**/__pycache__/
+polymarket-agent/.pytest_cache/
+polymarket-agent/*.egg-info/
